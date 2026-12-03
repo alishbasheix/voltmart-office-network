@@ -29,7 +29,32 @@ text
             VLAN 30 VLAN 10 VLAN 20
              Guest   Sales    IT
 
+Test Results of ping from PC1 to PC2 and PC3:
+C:\>ping 192.168.10.2
 
+Pinging 192.168.10.2 with 32 bytes of data:
 
+Request timed out.
+Reply from 192.168.10.2: bytes=32 time=13ms TTL=127
+Reply from 192.168.10.2: bytes=32 time=11ms TTL=127
+Reply from 192.168.10.2: bytes=32 time=17ms TTL=127
 
+Ping statistics for 192.168.10.2:
+    Packets: Sent = 4, Received = 3, Lost = 1 (25% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 11ms, Maximum = 17ms, Average = 13ms
+
+C:\>ping 192.168.10.98
+
+Pinging 192.168.10.98 with 32 bytes of data:
+
+Reply from 192.168.10.98: bytes=32 time<1ms TTL=127
+Reply from 192.168.10.98: bytes=32 time=27ms TTL=127
+Reply from 192.168.10.98: bytes=32 time=13ms TTL=127
+Reply from 192.168.10.98: bytes=32 time=13ms TTL=127
+
+Ping statistics for 192.168.10.98:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 27ms, Average = 13ms
       
