@@ -10,19 +10,19 @@ vlan 30
  name Guest
 exit
 
-interface range fa0/1 - 5
+interface range fa0/1 - 7
  switchport mode access
  switchport access vlan 10
  no shutdown
 exit
 
-interface range fa0/6 - 10
+interface range fa0/8 - 17
  switchport mode access
  switchport access vlan 20
  no shutdown
 exit
 
-interface range fa0/11 - 15
+interface range fa0/18 - 24
  switchport mode access
  switchport access vlan 30
  no shutdown
