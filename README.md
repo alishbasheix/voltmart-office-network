@@ -1,3 +1,6 @@
+# Voltmart Office Network Task 3
+![Task 3 Packet Tracer Topology](task3-topology.png)
+
 
 # Voltmart Office Network Task 2
 
@@ -5,7 +8,7 @@
 
 # VoltMart Office Network - Task 1
 
-Subnetting Table
+##Subnetting Table
 
 | Department | VLAN | Network ID | Subnet Mask | Usable Range | Broadcast |
 
@@ -13,7 +16,7 @@ Subnetting Table
 | Sales | 10 | 192.168.10.64 | 255.255.255.224 (/27) | 192.168.10.65 - 192.168.10.94 | 192.168.10.95 |
 | IT | 20 | 192.168.10.96 | 255.255.255.240 (/28) | 192.168.10.97 - 192.168.10.110 | 192.168.10.111 |
 
-Text Topology Diagram
+##Text Topology Diagram
 
 text
              +------------------+
@@ -29,7 +32,7 @@ text
             VLAN 30 VLAN 10 VLAN 20
              Guest   Sales    IT
 
-Test Results of ping from PC1 to PC2 and PC3:
+## Test Results of ping from PC1 to PC2 and PC3:
 C:\>ping 192.168.10.2
 
 Pinging 192.168.10.2 with 32 bytes of data:
@@ -56,5 +59,9 @@ Reply from 192.168.10.98: bytes=32 time=13ms TTL=127
 Ping statistics for 192.168.10.98:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
+
+
+## Summary:
+All Devices can successfully communicate with each other over different Vlans using Router-on-a-stick method
     Minimum = 0ms, Maximum = 27ms, Average = 13ms
       
