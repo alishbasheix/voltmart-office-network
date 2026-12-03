@@ -1,6 +1,17 @@
 # Voltmart Office Network Task 3
 ![Task 3 Packet Tracer Topology](task3-topology.png)
 
+## IP Addressing Table
+
+| Department / Role | VLAN ID | Interface / Port | Network ID | Subnet Mask | CIDR | Default Gateway / Assigned IP | Usable Host Range | Broadcast Address |
+| :--- | :---: | :--- | :--- | :--- | :---: | :--- | :--- | :--- |
+| Guest Wi-Fi Subnet | 30 | `Gig0/0.30` (Router) | `192.168.10.0` | `255.255.255.192` | `/26` | `192.168.10.1` | `192.168.10.2` - `192.168.10.62` | `192.168.10.63` |
+| Guest Test Host | 30 | `Fa0/11` (Switch Access) | `192.168.10.0` | `255.255.255.192` | `/26` | `192.168.10.2` (GW: `.1`) | `192.168.10.2` - `192.168.10.62` | `192.168.10.63` |
+| Sales Subnet | 10 | `Gig0/0.10` (Router) | `192.168.10.64` | `255.255.255.224` | `/27` | `192.168.10.65` | `192.168.10.66` - `192.168.10.94` | `192.168.10.95` |
+| Sales Test Host | 10 | `Fa0/1` (Switch Access) | `192.168.10.64` | `255.255.255.224` | `/27` | `192.168.10.66` (GW: `.65`) | `192.168.10.66` - `192.168.10.94` | `192.168.10.95` |
+| IT Subnet | 20 | `Gig0/0.20` (Router) | `192.168.10.96` | `255.255.255.240` | `/28` | `192.168.10.97` | `192.168.10.98` - `192.168.10.110` | `192.168.10.111` |
+| IT Test Host | 20 | `Fa0/6` (Switch Access) | `192.168.10.96` | `255.255.255.240` | `/28` | `192.168.10.98` (GW: `.97`) | `192.168.10.98` - `192.168.10.110` | `192.168.10.111` |
+| Trunk Link | 10, 20, 30 | `SW1 Gig0/1` <-> `R1 Gig0/0` | N/A (802.1Q Trunk) | N/A | N/A | No IP on parent `Gig0/0` | N/A | N/A |
 
 # Voltmart Office Network Task 2
 
