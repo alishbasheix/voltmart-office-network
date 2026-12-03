@@ -19,7 +19,15 @@ text
              |      Switch      |
              +--+------+------+---+
                 |      |      |
-          Fa0/1 |      | Fa0/2| Fa0/3
+          Fa0/18 |      | Fa0/1| Fa0/8
                 v      v      v
             VLAN 30 VLAN 10 VLAN 20
              Guest   Sales    IT
+
+# Voltmart Office Network Task 2
+
+![Task 2 Packet Tracer Topology](task2-topology.png)
+
+
+
+      
