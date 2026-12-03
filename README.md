@@ -1,3 +1,8 @@
+
+# Voltmart Office Network Task 2
+
+![Task 2 Packet Tracer Topology](task2-topology.png)
+
 # VoltMart Office Network - Task 1
 
 Subnetting Table
@@ -24,9 +29,6 @@ text
             VLAN 30 VLAN 10 VLAN 20
              Guest   Sales    IT
 
-# Voltmart Office Network Task 2
-
-![Task 2 Packet Tracer Topology](task2-topology.png)
 
 
 
