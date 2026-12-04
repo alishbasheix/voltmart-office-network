@@ -58,6 +58,9 @@ Ping statistics for 192.168.10.2:
 Approximate round trip times in milli-seconds:
     Minimum = 11ms, Maximum = 17ms, Average = 13ms
 
+
+    Ping pass
+
 C:\>ping 192.168.10.98
 
 Pinging 192.168.10.98 with 32 bytes of data:
@@ -71,8 +74,12 @@ Ping statistics for 192.168.10.98:
     Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
 Approximate round trip times in milli-seconds:
 
+ping pass
 
-## Summary:
+## Test Summary:
+ping 192.168.10.66    Successfull
+ping 192.168.10.2     Successfull
+ping 192.168.10.98     Successfull
 All Devices can successfully communicate with each other over different Vlans using Router-on-a-stick method
     Minimum = 0ms, Maximum = 27ms, Average = 13ms
       
